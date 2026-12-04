@@ -1,0 +1,92 @@
+[
+ {
+  "id": 21,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "unclear",
+  "explanation": "Предложение EN включает фразу «The Pomeranian growled» (RU «Шпиц заворчал» стоит в предыдущем сегменте). Это сдвиг границы при выравнивании, а не ошибка перевода.",
+  "alternative": "",
+  "confidence": 0.8
+ },
+ {
+  "id": 24,
+  "category": "REG",
+  "severity": "minor",
+  "status": "strategy",
+  "explanation": "«изволили приехать» (учтивая, чуть ироничная форма) передана нейтральным «Have you been long in Yalta?»; в английском нет аналога, потеря оттенка допустима.",
+  "alternative": "Have you been long in Yalta, may I ask?",
+  "confidence": 0.6
+ },
+ {
+  "id": 37,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Смысл сохранён; «С.» передано как «S----» (типографская условность), «ему хочется отдохнуть» → «needed a holiday» — небольшая транспозиция.",
+  "alternative": "",
+  "confidence": 0.8
+ },
+ {
+  "id": 39,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Перевод точен, имя транслитерировано (Anna Sergeyevna).",
+  "alternative": "",
+  "confidence": 0.9
+ },
+ {
+  "id": 46,
+  "category": "ADD",
+  "severity": "minor",
+  "status": "strategy",
+  "explanation": "Безличное «срывало шляпы» экспликировано: «the wind … blew people's hats off» (добавлены «the wind» и «people's»). Естественная эксплицитация, смысл не искажён.",
+  "alternative": "",
+  "confidence": 0.65
+ },
+ {
+  "id": 80,
+  "category": "DIST",
+  "severity": "minor",
+  "status": "unclear",
+  "explanation": "«оправдываешься» передано как «need to be forgiven» (прощение вместо оправдания); теряется повтор ключевого слова «оправдываться» в следующих репликах. Возможная модуляция, но связь реплик ослабляется.",
+  "alternative": "You seem to be justifying yourself.",
+  "confidence": 0.6
+ },
+ {
+  "id": 81,
+  "category": "DIST",
+  "severity": "minor",
+  "status": "unclear",
+  "explanation": "«Чем мне оправдаться?» свёрнуто до «Forgiven?», утрачено значение «чем» и лексический повтор. Продолжение реплики («don't attempt to justify myself») частично восстанавливает смысл.",
+  "alternative": "What have I to justify myself with?",
+  "confidence": 0.6
+ },
+ {
+  "id": 120,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Перевод точен; «привлекал ее к себе» → «drew her to him», «страстно» → «passionately».",
+  "alternative": "",
+  "confidence": 0.9
+ },
+ {
+  "id": 147,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Смысл сохранён; порядок «горах и море» изменён на «the sea and the mountains», обобщающее «one's heart» — допустимо.",
+  "alternative": "",
+  "confidence": 0.85
+ },
+ {
+  "id": 148,
+  "category": "CR",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Реалия «Петровка» сохранена без пояснений (форенизация); остальное передано точно.",
+  "alternative": "",
+  "confidence": 0.8
+ }
+]

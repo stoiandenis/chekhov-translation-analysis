@@ -1,0 +1,92 @@
+[
+ {
+  "id": 249,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Повтор «уезжайте» сохранён, многоточие передано.",
+  "alternative": "",
+  "confidence": 0.9
+ },
+ {
+  "id": 259,
+  "category": "REG",
+  "severity": "minor",
+  "status": "strategy",
+  "explanation": "Восклицание заменено точкой («But now let us part.»): ослаблена экспрессия; смысл сохранён.",
+  "alternative": "But now let us part!",
+  "confidence": 0.5
+ },
+ {
+  "id": 263,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Перевод точен. Номер части «IV» прилип к предложению — артефакт подготовки текста, а не перевода.",
+  "alternative": "",
+  "confidence": 0.85
+ },
+ {
+  "id": 269,
+  "category": "REG",
+  "severity": "minor",
+  "status": "unclear",
+  "explanation": "«Валил … снег» (экспрессивный глагол) → «Snow was falling»: интенсивность ослаблена.",
+  "alternative": "Snow was coming down in big wet flakes.",
+  "confidence": 0.55
+ },
+ {
+  "id": 285,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Перевод точен; «directly» — архаичный вариант «сразу».",
+  "alternative": "",
+  "confidence": 0.85
+ },
+ {
+  "id": 286,
+  "category": "ADD",
+  "severity": "minor",
+  "status": "strategy",
+  "explanation": "«Не могу.» → «I can't talk.»: добавлено «talk» по контексту (следующее предложение «Она не могла говорить»). Естественная эксплицитация.",
+  "alternative": "",
+  "confidence": 0.65
+ },
+ {
+  "id": 299,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Перевод точен.",
+  "alternative": "",
+  "confidence": 0.95
+ },
+ {
+  "id": 309,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "unclear",
+  "explanation": "Русская часть содержит два предложения, EN — только «Don't cry, my darling» (вторая фраза в следующем сегменте). Артефакт выравнивания, сам перевод точен.",
+  "alternative": "",
+  "confidence": 0.8
+ },
+ {
+  "id": 311,
+  "category": "REG",
+  "severity": "minor",
+  "status": "strategy",
+  "explanation": "«давай поговорим» (разговорное) → «Let us talk now» (книжное): регистр чуть повышен, это характерный стиль перевода.",
+  "alternative": "Let's talk now, let's think of something.",
+  "confidence": 0.55
+ },
+ {
+  "id": 313,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Свободно-косвенный вопрос передан с подлежащим «they»; «пут» → «bondage»; допустимая трансформация.",
+  "alternative": "",
+  "confidence": 0.75
+ }
+]

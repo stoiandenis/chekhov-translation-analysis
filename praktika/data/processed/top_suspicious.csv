@@ -1,0 +1,21 @@
+﻿rank,id,type,suspicion,reasons,labse_sim,chrF,ru,en,nllb
+1,27,0:1,1.0,"низкая близость LaBSE (ru–en), низкий chrF (NLLB vs перевод)",,,,There was a brief silence.,
+2,48,0:1,1.0,"низкая близость LaBSE (ru–en), низкий chrF (NLLB vs перевод)",,,,One did not know what to do with oneself.,
+3,126,0:1,1.0,"низкая близость LaBSE (ru–en), низкий chrF (NLLB vs перевод)",,,,"""It's the finger of destiny!""",
+4,131,0:1,1.0,"низкая близость LaBSE (ru–en), низкий chrF (NLLB vs перевод)",,,,"That's right.""",
+5,135,0:1,1.0,"низкая близость LaBSE (ru–en), низкий chrF (NLLB vs перевод)",,,,Don't remember evil against me.,
+6,187,0:1,1.0,"низкая близость LaBSE (ru–en), низкий chrF (NLLB vs перевод)",,,,"The porter pronounced the name ""Dridirits.""",
+7,207,0:1,1.0,"низкая близость LaBSE (ru–en), низкий chrF (NLLB vs перевод)",,,,"You're in a nice fix. . . .""",
+8,208,1:0,1.0,"низкая близость LaBSE (ru–en), низкий chrF (NLLB vs перевод)",,,Вот и сиди тут».,,You sit right there.
+9,310,0:1,1.0,"низкая близость LaBSE (ru–en), низкий chrF (NLLB vs перевод)",,,,"""You've had your cry; that's enough. . . .",
+10,81,1:1,0.8925,"необычное отношение длин, низкий chrF (NLLB vs перевод)",0.6018999814987183,3.03,— Чем мне оправдаться?,"""Forgiven?",What's my excuse?
+11,80,1:1,0.8914,"низкая близость LaBSE (ru–en), NLLB далёк от перевода (LaBSE)",0.5458999872207642,6.66,— Ты точно оправдываешься.,"""You seem to feel you need to be forgiven.""",You're right.
+12,21,1:1,0.8817,"необычное отношение длин, низкая близость LaBSE (ru–en)",0.5819000005722046,18.09,Гуров опять погрозил.,The Pomeranian growled: Gurov shook his finger at it again.,The Guru has threatened again.
+13,223,1:1,0.8692,"низкий chrF (NLLB vs перевод), NLLB далёк от перевода (LaBSE)",0.7127000093460083,4.57,— Здравствуйте.,"""Good-evening."""," Hi, how are you?"
+14,309,2:1,0.8501,"низкая близость LaBSE (ru–en), необычное отношение длин",0.6776999831199646,27.13,"— Перестань, моя хорошая, — говорил он. — Поплакала — и будет…","""Don't cry, my darling,"" he said.","Stop it, my dear, he said, cry and it will be..."
+15,249,1:1,0.8432,"низкий chrF (NLLB vs перевод), необычное отношение длин",0.7149999737739563,13.9,"Уезжайте сегодня же, уезжайте сейчас…",Go away to-day; go away at once. . . .,"Get out of here today, get out of here now..."
+16,259,1:1,0.8364,"низкий chrF (NLLB vs перевод), низкая близость LaBSE (ru–en)",0.7156000137329102,14.94,А теперь расстанемся!,But now let us part.,Let's break up now!
+17,248,1:1,0.8276,"NLLB далёк от перевода (LaBSE), низкий chrF (NLLB vs перевод)",0.744700014591217,13.49,— Мы с вами обезумели.,"""We are mad.",You and I are out of our minds.
+18,46,1:1,0.8179,"NLLB далёк от перевода (LaBSE), низкая близость LaBSE (ru–en)",0.7408000230789185,25.83,"В комнатах было душно, а на улицах вихрем носилась пыль, срывало шляпы.","It was sultry indoors, while in the street the wind whirled the dust round and round, and blew people's hats off.","The rooms were dry, and the streets were filled with dust, and the hats were torn apart."
+19,311,1:1,0.8129,"необычное отношение длин, NLLB далёк от перевода (LaBSE)",0.7455000281333923,27.03,"Теперь давай поговорим, что-нибудь придумаем.","Let us talk now, let us think of some plan.""",Now let's talk and figure something out.
+20,285,1:1,0.8013,"необычное отношение длин, низкая близость LaBSE (ru–en)",0.741100013256073,29.89,"— Погоди, сейчас скажу…","""Wait; I'll tell you directly. . . .","Wait, I'm going to tell you..."

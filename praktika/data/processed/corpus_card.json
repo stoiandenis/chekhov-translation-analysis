@@ -1,0 +1,31 @@
+{
+  "author": "Anton Chekhov (А. П. Чехов)",
+  "work_ru": "Дама с собачкой",
+  "work_en": "The Lady with the Dog",
+  "year_original": 1899,
+  "translator": "Constance Garnett",
+  "year_translation": 1917,
+  "direction": "ru-en",
+  "source_ru": "https://ru.wikisource.org/wiki/%D0%94%D0%B0%D0%BC%D0%B0_%D1%81_%D1%81%D0%BE%D0%B1%D0%B0%D1%87%D0%BA%D0%BE%D0%B9_(%D0%A7%D0%B5%D1%85%D0%BE%D0%B2)",
+  "source_en": "https://www.gutenberg.org/ebooks/13415",
+  "license_note": "Оба текста — общественное достояние (проверить статус в вашей стране и указать в отчёте).",
+  "access_date": "2026-12-04",
+  "sentences_ru": 342,
+  "sentences_en": 338,
+  "aligned_pairs": 317,
+  "pair_types": {
+    "1:1": 253,
+    "2:1": 33,
+    "1:2": 22,
+    "0:1": 8,
+    "1:0": 1
+  },
+  "low_confidence_pairs": 11,
+  "mean_sim_1to1": 0.8374083003952568,
+  "sha256": {
+    "ru.txt": "3ff7f2752faaf793310a35ce34abcb3025317b84c45dede51c9da47dd473f903",
+    "en.txt": "6c8e85e0c3d944439a5c0cf5ac63753d46dff3f59824e6642812357714024575",
+    "aligned.csv": "b560472414d0c0150bb3f5e113138b093f64c2bc027285efee2443aaf05096e7"
+  },
+  "method": "LaBSE embeddings + dynamic programming (1:1, 2:1, 1:2, 1:0, 0:1)"
+}

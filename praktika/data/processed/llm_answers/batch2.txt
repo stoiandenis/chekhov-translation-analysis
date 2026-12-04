@@ -1,0 +1,92 @@
+[
+ {
+  "id": 151,
+  "category": "CR",
+  "severity": "minor",
+  "status": "error",
+  "explanation": "«селянка на сковородке» передана как «salt fish and cabbage»: заменено блюдо, потеряно «на сковородке» и многоточие. Денотат изменён.",
+  "alternative": "He could already eat a whole plateful of fried solyanka…",
+  "confidence": 0.55
+ },
+ {
+  "id": 161,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Перевод точен; безличное «томило» → «He was tormented»; «И уже» (уже сейчас) не передано, но не критично.",
+  "alternative": "",
+  "confidence": 0.8
+ },
+ {
+  "id": 167,
+  "category": "DIST",
+  "severity": "minor",
+  "status": "unclear",
+  "explanation": "«фат» (самодовольный щеголь) передано как «lady-killer» (покоритель сердец): оттенок смещён; «Димитрий» — транслитерация.",
+  "alternative": "The part of a fop does not suit you at all, Dmitri.",
+  "confidence": 0.6
+ },
+ {
+  "id": 173,
+  "category": "REG",
+  "severity": "minor",
+  "status": "unclear",
+  "explanation": "«осетрина-то с душком» → «the sturgeon was a bit too strong»: потерян образ запаха и частица «-то», ослаблена бытовая пошлость фразы, которая важна для следующего абзаца.",
+  "alternative": "You were right earlier: the sturgeon was a bit off!",
+  "confidence": 0.65
+ },
+ {
+  "id": 196,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Перевод точен; «игру на рояли» → «a piano» (опущен глагол, смысл ясен).",
+  "alternative": "",
+  "confidence": 0.9
+ },
+ {
+  "id": 203,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Перевод точен; «зачем-то» → «for some reason».",
+  "alternative": "",
+  "confidence": 0.85
+ },
+ {
+  "id": 223,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "«Здравствуйте» → «Good-evening»: конкретизация по контексту (вечер в театре), допустимо.",
+  "alternative": "",
+  "confidence": 0.8
+ },
+ {
+  "id": 224,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "Перевод точен, включая «fan and the lorgnette».",
+  "alternative": "",
+  "confidence": 0.9
+ },
+ {
+  "id": 237,
+  "category": "NONE",
+  "severity": "neutral",
+  "status": "strategy",
+  "explanation": "«Я едва жива» → «I am half dead»: идиоматический эквивалент.",
+  "alternative": "",
+  "confidence": 0.85
+ },
+ {
+  "id": 248,
+  "category": "DIST",
+  "severity": "minor",
+  "status": "strategy",
+  "explanation": "«обезумели» (результат: сошли с ума) → «are mad» (состояние); смещение вида допустимо по-английски.",
+  "alternative": "We have gone mad.",
+  "confidence": 0.6
+ }
+]
