@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+matplotlib
+sentence-transformers
+transformers
+sentencepiece
+sacrebleu
+torch
